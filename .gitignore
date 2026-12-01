@@ -25,3 +25,6 @@ results_auto/
 # Archived local data (see archive/README.md)
 archive/checkpoint_backups_2026-11-08/
 archive/pena_results_superseded/
+
+CLAUDE.md
+.claude/
