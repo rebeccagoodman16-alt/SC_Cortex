@@ -3,29 +3,13 @@ __pycache__/
 .venv/
 *.pyc
 
-# Generated numerical results and figures.
-02_Brunel_SNN/results/*
-02_Brunel_SNN/figures/*
-
-# Generated Holy Kale condition results.
-01_Original_Colab/results/
-
-# Automatic simulation caches and pre-integration backups
+# Simulation outputs
 results_auto/
-.checkpoint_backups/
-**/results/cache/
-
-# Pena et al. (2018) replication outputs
+01_Original_Colab/results/
+02_Brunel_SNN/results/
+02_Brunel_SNN/figures/
 05_Pena2018_Replication/results/*
 05_Pena2018_Replication/figures/*
+05_Pena2018_Replication/logs/
 !05_Pena2018_Replication/results/.gitkeep
 !05_Pena2018_Replication/figures/.gitkeep
-05_Pena2018_Replication/logs/
-
-# Archived local data (see archive/README.md)
-archive/checkpoint_backups_2026-11-08/
-archive/pena_results_superseded/
-
-CLAUDE.md
-.claude/
-05_Pena2018_Replication/results/net_er_*.npz
